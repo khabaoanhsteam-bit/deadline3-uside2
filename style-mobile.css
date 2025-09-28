@@ -25,10 +25,12 @@
     #content {
         width: 546px;
         height: 267px;
+        order: 1;
     }
     #image {
         width: 546px;
         height: 491px;
+        order: 2;
     }
 
     .box-title {
@@ -111,4 +113,5 @@
         height: auto;
     }
 }
+
 
